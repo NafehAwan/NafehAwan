@@ -2,7 +2,7 @@
 <p align="center">Young founder and web developer. I build things people actually use, from a Minecraft client to AI-powered web apps.</p>
 
 ### About me
-- 🚀 Founder of **Value Client**, a Minecraft client with **300+ downloads** in its first few months, heading for 1,000
+- 🚀 Founder of **[Value Client](https://valueclient.vercel.app)**, a Minecraft client with **300+ downloads** in its first few months, heading for 1,000
 - 💻 I build web apps end to end: interface, database, sign-in and deployment
 - 🤖 I like adding practical AI features, like a study chatbot or a trip planner
 - 🏆 Looking for my next hackathon to build something crazy
@@ -10,7 +10,7 @@
 ### Featured projects
 | Project | What it does | Built with |
 |---|---|---|
-| [Prepify AI](https://github.com/NafehAwan/PrepifyAI) | MCQ practice for FBISE Class 9: chapter tests, timed mock exams, friend challenges and a leaderboard | Next.js, React, TypeScript, Supabase |
+| [Prepify AI](https://github.com/NafehAwan/PrepifyAI) · [live](https://prepifyaii.vercel.app) | MCQ practice for FBISE Class 9: chapter tests, timed mock exams, friend challenges and a leaderboard | Next.js, React, TypeScript, Supabase |
 | [Vandor](https://github.com/NafehAwan/Vandor) · [live](https://vandor.netlify.app) | AI travel planner with day-by-day itineraries, budgets, PDF export and shareable trips | React, TypeScript, Vite, Tailwind, Firebase, Groq |
 | [Pakistan Air Quality Tracker](https://github.com/NafehAwan/Pakistan-Air-Quality-Tracker) · [live](https://pakistan-air-quality-tracker.vercel.app) | Live air quality for any town in Pakistan, with pollutant breakdown, trends and health tips | HTML, CSS, JavaScript, Open-Meteo API |
 
