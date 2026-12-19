@@ -2,10 +2,10 @@
 <p align="center">14-year-old founder and web developer. I build things people actually use, from a Minecraft client to AI-powered web apps.</p>
 
 ### About me
-- 🚀 Founder of **[Value Client](https://valueclient.vercel.app)**, a Minecraft client with **300+ downloads** in its first few months, heading for 1,000
-- 💻 I build web apps end to end: interface, database, sign-in and deployment
-- 🤖 I like adding practical AI features, like a study chatbot or a trip planner
-- 🏆 Looking for my next hackathon to build something crazy
+-  Founder of **[Value Client](https://valueclient.vercel.app)**, a Minecraft client with **300+ downloads** in its first few months, heading for 1,000
+-  I build web apps end to end: interface, database, sign-in and deployment
+-  I like adding practical AI features, like a study chatbot or a trip planner
+-  Looking for my next hackathon to build something crazy
 
 ### Featured projects
 | Project | What it does | Built with |
